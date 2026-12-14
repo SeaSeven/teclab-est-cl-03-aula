@@ -1,0 +1,11 @@
+TecLab EST-CL-03 — Condicions d'accés i ús educatiu
+
+La versió d'aula de TecLab es destina a la pràctica Pt 3.1 del mòdul 0968. S'autoritza l'accés públic i l'execució del programari al navegador per a ús educatiu no comercial, incloses les còpies tècniques necessàries per a aquesta execució, dins l'abast dels drets de què disposi qui autoritza la publicació.
+
+Els altres drets sobre el codi propi queden reservats als seus titulars. No es concedeix una llicència oberta ni permisos addicionals de modificació, redistribució o explotació comercial del codi propi, sens perjudici dels drets reconeguts per la llei.
+
+Les llicències de tercers es mantenen íntegres i consten a THIRD-PARTY-NOTICES.txt. Els tres documents docents conserven la seva autoria i llicència originals CC BY-NC-SA 4.0; aquestes condicions no les modifiquen ni apliquen aquesta llicència al codi.
+
+La publicació d'aquest text i del programari queda condicionada a la confirmació dels drets necessaris per part del titular o representant autoritzat, registrada mitjançant l'empremta SHA-256 aprovada al repositori. No s'atribueix aquí cap titularitat no acreditada.
+
+Simulació didàctica: no certifica una instal·lació industrial ni substitueix els procediments de seguretat. Les dades del projecte es processen al navegador; els lliuraments es desen localment.
